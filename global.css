@@ -3,3 +3,12 @@
 @import 'tailwindcss/utilities.css';
 
 @import 'nativewind/theme';
+
+@theme {
+    --color-brand-primary: #0070c0;
+    --color-brand-text: #404040;
+    --color-brand-secondary: #bcf99f;
+    --color-brand-background: #fff9fe;
+    --color-brand-border: #eeeeee;
+    --color-success: #00bb00;
+}
